@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Oliver buys 4 sandwiches. Each costs $5. What is the total amount he paid?<br><img width='30%' src='./question/16.png'>",
+    "options": ["$15", "$20", "$25", "$30"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "The cost of 1 glass of juice is $3. What is the cost of 5 glasses of juice?<br><img width='30%' src='./question/17.png'>",
+    "options": ["$5", "$10", "$15", "$20"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "The cost of 1 watermelon is $4. Find the cost of 4 watermelons?<br><img width='30%' src='./question/18.png'>",
+    "options": ["$4", "$8", "$12", "$16"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Matt buys 3 burgers. Each costs $6. What is the total amount he paid?<br><img width='30%' src='./question/19.png'>",
+    "options": ["$6", "$12", "$18", "$24"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Ben buys 6 kiwis. Each costs $1. What is the total amount he paid?<br><img width='30%' src='./question/20.png'>",
+    "options": ["$4", "$5", "$6", "$7"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "$24 shared among 3 kids. How much does one get?<br><img width='30%' src='./question/21.png'>",
+    "options": ["$2", "$4", "$6", "$8"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q7",
+    "question": "$30 shared among 10 kids. How much does one get?<br><img width='30%' src='./question/22.png'>",
+    "options": ["$3", "$6", "$9", "$15"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "$21 shared among 7 kids. How much does one get?<br><img width='30%' src='./question/23.png'>",
+    "options": ["$1", "$2", "$3", "$7"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "$50 shared among 5 kids. How much does one get?<br><img width='30%' src='./question/24.png'>",
+    "options": ["$10", "$20", "$30", "$25"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "$100 shared among 10 kids. How much does one get?<br><img width='30%' src='./question/25.png'>",
+    "options": ["$5", "$10", "$15", "$20"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "An apple costs $2. Matt buys 3 apples. How much does he pay?",
+    "options": ["$5", "$6", "$7", "$8"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Matt buys 4 bananas. Each costs $2. How much does he pay?",
+    "options": ["$6", "$8", "$9", "$10"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "$40 shared among 8 kids. How much does one get?",
+    "options": ["$4", "$5", "$6", "$7"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "$12 shared among 6 kids. How much does one get?",
+    "options": ["$1", "$2", "$3", "$4"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "$60 shared among 5 kids. How much does one get?",
+    "options": ["$10", "$11", "$12", "$15"],
+    "correct": 2
+  }
+]
